@@ -9,7 +9,7 @@ pipeline{
 
     stage('Run Script'){
       steps{
-        bat '"C:\Python312\python.exe" test.py'
+        bat '"C:/Python312/python.exe" test.py'
       }
     }
   }
